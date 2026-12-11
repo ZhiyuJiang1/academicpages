@@ -1,24 +1,24 @@
 # Zhiyu Jiang Academic Website
 
-This repository contains the source code for my academic website.
+[Live website](https://zhiyujiang1.github.io/academicpages/) · Jekyll and Academic Pages on GitHub Pages
 
-- Website: https://zhiyujiang1.github.io/academicpages/
-- Repository: https://github.com/ZhiyuJiang1/academicpages
+| Path | What to edit |
+| --- | --- |
+| `_config.yml` | Site URL, author profile, and publication categories |
+| `_pages/` | Homepage (`about.md`), CV, links, and section index pages |
+| `_data/navigation.yml` | Main navigation |
+| `_data/news.yml` | News in newest-first order. The homepage shows the first three entries. |
+| `_publications/` | One Markdown file per paper. Use `preprints` or `manuscripts` as the category. |
+| `_talks/`, `_awards/`, `_teaching/` | Individual talks, awards, and teaching records |
+| `_layouts/`, `_includes/` | Page templates and shared markup |
+| `_sass/`, `assets/css/main.scss` | Styles and the Sass entry point |
+| `assets/js/` | JavaScript for the site, including the theme switcher |
+| `images/`, `files/` | Site images and optional public downloads |
 
-## Structure
+Keep existing front-matter `permalink` values when renaming source files so that
+published URLs keep working. Add a new `files/` directory when the site needs
+its first downloadable attachment.
 
-- `_pages/`: main pages such as About, CV, Publications, Talks, Awards, and Teaching
-- `_publications/`: publication entries
-- `_talks/`: talks and presentations
-- `_teaching/`: teaching records
-- `_awards/`: awards and scholarships
-- `_data/`: shared site data such as navigation
-- `files/`: downloadable files such as PDFs and CVs
-- `images/`: profile image and other static images
-- `assets/`, `_includes/`, `_layouts/`, `_sass/`: theme and styling assets
-
-## Notes
-
-This site is built with Jekyll and based on the Academic Pages template, with local customization for my own academic profile.
-
-Several template-only files and optional utilities that were not being used have been removed to keep the repository easier to maintain.
+GitHub Pages builds the site from `master`. The deployed site loads the checked-in
+`assets/js/main.min.js`. To regenerate it after editing a source used by the
+bundle, run `npm install` and `npm run build:js`.
