@@ -30,7 +30,6 @@ breadcrumbs              : false
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled"
-talkmap_link             : false
 
 atom_feed:
   hide                   : false
@@ -54,7 +53,6 @@ exclude:
   - .sass-cache
   - assets/js/_main.js
   - assets/js/plugins
-  - assets/js/vendor
   - CHANGELOG
   - Capfile
   - config
