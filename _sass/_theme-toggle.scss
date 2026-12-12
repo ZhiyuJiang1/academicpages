@@ -88,7 +88,6 @@
 :root[data-theme="dark"] .archive__item-title,
 :root[data-theme="dark"] .author__name,
 :root[data-theme="dark"] .profile-hero__name,
-:root[data-theme="dark"] .profile-card__title,
 :root[data-theme="dark"] .profile-label,
 :root[data-theme="dark"] .profile-link-card__title,
 :root[data-theme="dark"] .link-directory__title {
@@ -102,7 +101,6 @@
 :root[data-theme="dark"] .profile-hero__role,
 :root[data-theme="dark"] .profile-hero__fields,
 :root[data-theme="dark"] .profile-news__text,
-:root[data-theme="dark"] .profile-badge,
 :root[data-theme="dark"] .profile-link-item--secondary,
 :root[data-theme="dark"] .profile-link-item--tertiary,
 :root[data-theme="dark"] .link-directory__list li {
@@ -139,12 +137,10 @@
   box-shadow: none !important;
 }
 
-:root[data-theme="dark"] .profile-card--accent,
 :root[data-theme="dark"] .cv-highlight {
   border-left-color: #60a5fa !important;
 }
 
-:root[data-theme="dark"] .profile-badge,
 :root[data-theme="dark"] .profile-news__date,
 :root[data-theme="dark"] .profile-hero__button,
 :root[data-theme="dark"] .theme-toggle {
@@ -236,7 +232,6 @@
   :root[data-theme="light"] .archive__item-title,
   :root[data-theme="light"] .author__name,
   :root[data-theme="light"] .profile-hero__name,
-  :root[data-theme="light"] .profile-card__title,
   :root[data-theme="light"] .profile-label,
   :root[data-theme="light"] .link-directory__title {
     color: #1f2937;
