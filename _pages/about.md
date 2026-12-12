@@ -20,17 +20,29 @@ My research interests are in theoretical condensed matter physics, with particul
 
 Based in Toyonaka, Osaka, Japan, and originally from Shenyang, China, I work in English, Chinese, and Japanese, and I welcome academic communication across disciplines and international research communities.
 
-<div class="profile-card profile-card--accent">
-  <strong class="profile-card__title">Research interests</strong>
-  <div class="profile-badge-group">
-    <span class="profile-badge">Open quantum systems</span>
-    <span class="profile-badge">Non-Hermitian physics</span>
-    <span class="profile-badge">Quantum walks</span>
-    <span class="profile-badge">Topological physics</span>
-    <span class="profile-badge">Tensor networks</span>
-    <span class="profile-badge">Quantum algorithms</span>
-    <span class="profile-badge">Quantum computing</span>
-  </div>
+## Research Interests
+
+<div class="research-topics">
+  <section>
+    <img src="{{ '/images/tensor-network.webp' | relative_url }}" alt="A square lattice of connected tensors, each with one open physical index." width="1600" height="880" loading="lazy" decoding="async">
+    <h3>Tensor Networks</h3>
+    <p>Tensor networks describe quantum many-body states by encoding entanglement in the links between tensors.</p>
+  </section>
+  <section>
+    <img src="{{ '/images/boundary-spectra.webp' | relative_url }}" alt="Complex energy levels of a two-dimensional lattice. Open boundaries give a horizontal line on the real axis. Periodic boundaries give a broad elliptical ring." width="1600" height="880" loading="lazy" decoding="async">
+    <h3>Non-Hermitian Systems</h3>
+    <p>In non-Hermitian systems, complex energies can describe how waves oscillate, grow, or decay.</p>
+  </section>
+  <section>
+    <img src="{{ '/images/topology.webp' | relative_url }}" alt="A blue ring and an orange ring linked once to form a Hopf link." width="1600" height="880" loading="lazy" decoding="async">
+    <h3>Topological Physics</h3>
+    <p>Topological phases of matter are defined by global features of quantum states that are stable against small local changes.</p>
+  </section>
+  <section>
+    <img src="{{ '/images/quantum-walk-3d.webp' | relative_url }}" alt="Position probabilities after 56 steps. Blue bars show the two peaks of a quantum walk. The orange surface shows a classical random walk peaking at the starting point." width="1600" height="880" loading="lazy" decoding="async">
+    <h3>Quantum Walks</h3>
+    <p>In a quantum walk, interference between different paths shapes how a particle spreads through space.</p>
+  </section>
 </div>
 
 ## Latest News
