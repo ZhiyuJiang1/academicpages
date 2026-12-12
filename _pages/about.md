@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Zhiyu Jiang"
+degree: PhD
 excerpt: "Theoretical condensed matter physics at QIQB, The University of Osaka."
 author_profile: true
 redirect_from:
@@ -9,12 +10,12 @@ redirect_from:
 ---
 
 <div class="affiliation">
-  <span class="role">Specially Appointed Researcher</span><span class="divider"> · </span><a href="https://qiqb.osaka-u.ac.jp/">QIQB</a> · The University of Osaka
+  <span class="role">Specially Appointed Researcher</span><span class="divider"> · </span><a href="https://qiqb.osaka-u.ac.jp/">QIQB</a> · <a href="https://www.osaka-u.ac.jp/en">The University of Osaka</a>
 </div>
 
-I study quantum many-body systems in [Hiroshi Ueda’s group](https://www.ueda-group.qiqb.osaka-u.ac.jp/). My current work focuses on tensor-network methods that [combine quantum and classical computation](https://www.jst.go.jp/kisoken/crest/project/1111119/1111119_2024.html).
+In [Hiroshi Ueda’s group](https://www.ueda-group.qiqb.osaka-u.ac.jp/), I use tensor network methods to study quantum many-body systems. This research is part of the JST CREST project “[Quantum-classical fusion mediated by tensor network](https://www.jst.go.jp/kisoken/crest/en/project/1111119/1111119_2024.html)”.
 
-I received my Ph.D. in applied physics from Hokkaido University, where I worked with [Hideaki Obuse](https://researchmap.jp/hideaki.obuse) on non-Hermitian topology and quantum walks.
+I received my PhD in Engineering from Hokkaido University in 2025. My [doctoral research](https://doi.org/10.14943/doctoral.k16337), supervised by [Hideaki Obuse](https://researchmap.jp/hideaki.obuse), focused on non-Hermitian topology and quantum walks.
 
 ## Research Interests
 

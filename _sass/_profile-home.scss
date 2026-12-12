@@ -80,7 +80,11 @@ body { line-height: 1.65; padding-bottom: 5rem; }
   font-weight: 600;
   letter-spacing: -.015em;
 }
-.home #main .page__title { font-size: 3rem; margin-bottom: .25rem; }
+.home #main .page__title {
+  font-size: 3rem;
+  margin-bottom: .25rem;
+  .degree { font-weight: 400; }
+}
 .affiliation { font-weight: 500; color: var(--muted); margin-bottom: 1.3rem; }
 .page__content > p { max-width: 75ch; margin: 0 0 1em; }
 .home .page__content > p:first-of-type { clear: both; }
@@ -156,7 +160,7 @@ body { line-height: 1.65; padding-bottom: 5rem; }
 @media (max-width: 640px) {
   #main, .masthead__inner-wrap, .page__footer footer { padding-inline: 1.15rem; }
   #main .page__title { font-size: 1.85rem; }
-  .home #main .page__title { font-size: 2.15rem; }
+  .home #main .page__title { font-size: clamp(1.5rem, 7.62vw, 2.15rem); }
   #main h2 { font-size: 1.5rem; }
   .affiliation { font-size: .9rem; line-height: 1.5; }
   .affiliation .role { display: block; }
