@@ -71,7 +71,7 @@ Theoretical condensed matter physics and computational physics
 
 ## Languages
 
-English (TOEIC), Chinese, and Japanese (JLPT N2)
+Mandarin Chinese, English, and Japanese
 
 ## Publications
 
