@@ -1,0 +1,40 @@
+{% assign paper = include.paper %}
+{% assign year = paper.date | date: '%Y' %}
+{% assign doi = paper.paperurl | split: '/abstract/' | last %}
+<p class="paper-authors">{{ paper.excerpt | replace: 'Zhiyu Jiang', '<strong>Zhiyu Jiang</strong>' }}</p>
+<p class="paper-source">
+  {% if paper.volume %}
+    <i>{{ paper.venue | replace: 'Physical Review', 'Phys. Rev.' }}</i> <strong>{{ paper.volume }}</strong>, {{ paper.article }} ({{ year }})
+  {% elsif paper.arxiv %}
+    arXiv:{{ paper.arxiv }} ({{ year }})
+  {% else %}
+    {{ paper.venue }} ({{ year }})
+  {% endif %}
+</p>
+<div class="paper-links">
+  {% if paper.volume and paper.paperurl %}
+    <a href="https://doi.org/{{ doi }}">DOI</a>
+  {% elsif paper.paperurl and paper.arxiv == nil %}
+    <a href="{{ paper.paperurl }}">Paper</a>
+  {% endif %}
+  {% if paper.arxiv %}
+    <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv</a>
+    <a href="https://arxiv.org/pdf/{{ paper.arxiv }}" aria-label="PDF on arXiv">PDF</a>
+  {% endif %}
+  {% if paper.bibkey %}
+    <details>
+      <summary>BibTeX</summary>
+      <pre>@{% if paper.volume %}article{% else %}misc{% endif %}&#123;{{ paper.bibkey }},
+  author = &#123;{{ paper.excerpt | replace: ', and ', ' and ' | replace: ', ', ' and ' }}&#125;,
+  title = &#123;&#123;{{ paper.title | replace: 'Z2', '$Z_2$' | escape }}&#125;&#125;,
+  year = &#123;{{ year }}&#125;,{% if paper.volume %}
+  journal = &#123;{{ paper.venue }}&#125;,
+  volume = &#123;{{ paper.volume }}&#125;,
+  pages = &#123;{{ paper.article }}&#125;,
+  doi = &#123;{{ doi }}&#125;,{% endif %}
+  archivePrefix = {arXiv},
+  eprint = &#123;{{ paper.arxiv }}&#125;
+&#125;</pre>
+    </details>
+  {% endif %}
+</div>
