@@ -1,24 +1,20 @@
 ---
 permalink: /
-title: "About me"
-excerpt: "About me"
+title: "Zhiyu Jiang"
+excerpt: "Theoretical condensed matter physics at QIQB, The University of Osaka."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<div class="profile-hero">
-  <div class="profile-hero__name">Zhiyu Jiang</div>
-  <div class="profile-hero__role">Specially Appointed Researcher · QIQB, The University of Osaka</div>
-  <div class="profile-hero__fields">Theoretical Condensed Matter Physics · Computational Physics</div>
+<div class="affiliation">
+  <span class="role">Specially Appointed Researcher</span><span class="divider"> · </span><a href="https://qiqb.osaka-u.ac.jp/">QIQB</a> · The University of Osaka
 </div>
 
-I am currently a Specially Appointed Researcher in the group of [Prof. Hiroshi Ueda](https://researchmap.jp/hiroshi_ueda) at the Center for Quantum Information and Quantum Biology (QIQB), The University of Osaka. Within Prof. Ueda's project, ["Quantum-classical fusion mediated by tensor network"](https://www.jst.go.jp/kisoken/crest/project/1111119/1111119_2024.html), I study how tensor-network methods can advance our understanding of quantum many-body phenomena and contribute to the development of quantum computation and quantum algorithms.
+I study quantum many-body systems in [Hiroshi Ueda’s group](https://www.ueda-group.qiqb.osaka-u.ac.jp/). My current work focuses on tensor-network methods that [combine quantum and classical computation](https://www.jst.go.jp/kisoken/crest/project/1111119/1111119_2024.html).
 
-My research interests are in theoretical condensed matter physics, with particular emphasis on open quantum systems, non-Hermitian physics, quantum walks, tensor networks, and topological phases. In my previous work, conducted in collaboration with my doctoral advisor, [Prof. Hideaki Obuse](https://researchmap.jp/hideaki.obuse), I investigated the topological properties of non-Hermitian systems and their simulation through non-unitary quantum walks.
-
-Based in Toyonaka, Osaka, Japan, and originally from Shenyang, China, I work in English, Chinese, and Japanese, and I welcome academic communication across disciplines and international research communities.
+I received my Ph.D. in applied physics from Hokkaido University, where I worked with [Hideaki Obuse](https://researchmap.jp/hideaki.obuse) on non-Hermitian topology and quantum walks.
 
 ## Research Interests
 
@@ -47,31 +43,6 @@ Based in Toyonaka, Osaka, Japan, and originally from Shenyang, China, I work in 
 
 ## Latest News
 
-<div class="profile-card profile-card--soft">
-  <div class="profile-news">
-    {% for item in site.data.news.items limit:3 %}
-      <div class="profile-news__item">
-        <div class="profile-news__date">{{ item.date }}</div>
-        <div class="profile-news__text">{{ item.text }}</div>
-      </div>
-    {% endfor %}
-  </div>
-  <a class="profile-card__footer-link" href="{{ '/news/' | relative_url }}">View all news →</a>
-</div>
+{% include news-list.html compact=true %}
 
-## Contact
-
-<div class="profile-card">
-  <div class="profile-contact-grid">
-    <div>
-      <div class="profile-label">Email</div>
-      <div><a href="mailto:jiang.zhiyu.qiqb@osaka-u.ac.jp">jiang.zhiyu.qiqb@osaka-u.ac.jp</a></div>
-    </div>
-    <div>
-      <div class="profile-label">Address</div>
-      <div>Toyonaka Co-Creation Building 707<br>
-      1-2 Machikaneyama-cho<br>
-      Toyonaka, Osaka 560-0053, Japan</div>
-    </div>
-  </div>
-</div>
+[View all news →]({{ '/news/' | relative_url }})

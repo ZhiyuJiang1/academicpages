@@ -1,0 +1,14 @@
+{% assign entries = site.data.news.items %}
+{% if include.compact %}{% assign entries = entries | slice: 0, 3 %}{% endif %}
+<ul class="news-list">
+  {% for item in entries %}
+    <li>
+      <time datetime="{{ item.date | replace: '.', '-' }}">{{ item.date }}</time>
+      <span>
+        {% if item.url %}<a href="{{ item.url | relative_url }}">{% endif %}
+        {% if include.compact and item.summary %}{{ item.summary }}{% else %}{{ item.text }}{% endif %}
+        {% if item.url %}</a>{% endif %}
+      </span>
+    </li>
+  {% endfor %}
+</ul>

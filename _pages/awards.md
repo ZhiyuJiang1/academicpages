@@ -5,8 +5,11 @@ permalink: /awards/
 author_profile: true
 ---
 
-{% include base_path %}
-
-{% for post in site.awards %}
-  {% include archive-single.html %}
-{% endfor %}
+<div class="records">
+  {% for post in site.awards %}
+    <article class="record">
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.excerpt | replace: " - ", " – " }}</p>
+    </article>
+  {% endfor %}
+</div>

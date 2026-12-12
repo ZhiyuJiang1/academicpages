@@ -5,28 +5,18 @@ permalink: /publications/
 author_profile: true
 ---
 
-<p>
-  My publications focus on non-Hermitian topology, open quantum systems, quantum walks, tensor-network methods, and quantum many-body physics.
-</p>
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
 {% for category in site.publication_category %}
-  {% assign posts_in_category = site.publications | where: 'category', category[0] | sort: 'date' | reverse %}
-  {% if posts_in_category.size > 0 %}
+  {% assign papers = site.publications | where: 'category', category[0] | sort: 'date' | reverse %}
+  {% if papers.size > 0 %}
     <h2>{{ category[1].title }}</h2>
-    {% assign posts_by_year = posts_in_category | group_by_exp: 'post', "post.date | date: '%Y'" %}
-    {% for year in posts_by_year %}
-      <h3>{{ year.name }}</h3>
-      <div style="margin-bottom: 1.5rem; padding-left: 0.8rem; border-left: 3px solid #e5e7eb;">
-        {% for post in year.items %}
-          {% include archive-single-publication.html %}
-        {% endfor %}
-      </div>
-    {% endfor %}
+    <div class="records">
+      {% for post in papers %}
+        {% include archive-single-publication.html %}
+      {% endfor %}
+    </div>
   {% endif %}
 {% endfor %}
+
+{% if site.author.googlescholar %}
+  <p><a href="{{ site.author.googlescholar }}">Google Scholar profile →</a></p>
+{% endif %}
