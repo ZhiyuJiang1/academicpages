@@ -1,0 +1,102 @@
+contact: 連絡先
+experience: 研究歴・職歴
+education: 学歴
+honors: 受賞・フェローシップ
+languages: 使用言語
+spoken: 中国語（普通話）、英語、日本語
+field: 物性理論・計算物理学
+publications: 論文
+preprints: プレプリント
+manuscripts: 学術誌掲載論文
+scholar: Google Scholar プロフィール
+talks: 学会・研究会発表
+teaching: 教育歴
+previous: 前へ
+next: 次へ
+share: 共有
+date: 発表日
+more_info: 詳細はこちら
+abstract: 概要
+original: 原文の要旨（英語）
+talk_id: 講演番号
+types:
+  Talk: 口頭発表
+  Invited Talk: 招待講演
+  Poster: ポスター発表
+  Teaching Assistant: ティーチング・アシスタント
+links:
+  osaka: 大阪大学
+  qiqb: 量子情報・量子生命研究センター（QIQB）
+  ueda: 上田グループ
+  profile: 上田 宏 · researchmap
+  hokkaido: 北海道大学
+  faculty: 大学院工学研究院・工学院
+  division: 応用物理学専攻
+  condensed: 数理物理工学研究室
+  solid: 固体物理学研究室
+  resources: 研究リソース
+  electrons: arXiv · 強相関電子系
+  quantum: arXiv · 量子物理学
+experience_entries:
+- title: 特任研究員
+  organization: 大阪大学 量子情報・量子生命研究センター
+  period: 2025年7月 – 現在
+- title: 学術研究員
+  organization: 北海道大学 大学院工学研究院
+  period: 2025年5月 – 6月
+- title: 研究生
+  organization: 北海道大学 大学院工学研究院
+  period: 2021年10月 – 2022年3月
+education_entries:
+- title: 博士（工学）
+  organization: 北海道大学 大学院工学院 応用物理学専攻
+  period: 2022年4月 – 2025年3月
+- title: 修士（理学）・理論物理学
+  organization: 大連理工大学 物理学院
+  period: 2018年9月 – 2021年6月
+- title: 学士（理学）・応用物理学
+  organization: 東北大学（中国・瀋陽）理学院
+  period: 2014年9月 – 2018年7月
+award_entries:
+- title: QuIST-VIII ポスター発表 第3位
+  organization: QuIST-VIII 組織委員会
+  period: 2024年8月
+  id: awards-1
+- title: 北海道大学 EXEX 博士人材フェローシップ
+  organization: 北海道大学
+  period: 2024年4月 – 2025年3月
+  id: awards-2
+- title: 北海道大学 DX 博士人材フェローシップ
+  organization: 北海道大学
+  period: 2022年4月 – 2024年3月
+  id: awards-3
+places:
+  AP INOGATE OSAKA, Osaka, Japan: 大阪・APイノゲート大阪
+  Dalian University of Technology, Dalian, China: 中国・大連理工大学
+  Hilton Haikou Meilan Hotel, Haikou, China: 中国・海口、ヒルトン海口美蘭
+  Hiyoshi Campus, Keio University, Yokohama, Japan: 横浜・慶應義塾大学日吉キャンパス
+  Hokkaido University, Sapporo, Japan: 札幌・北海道大学
+  Komaba Campus, The University of Tokyo, Tokyo, Japan: 東京・東京大学駒場キャンパス
+  NEU International Hotel, Shenyang, China: 中国・瀋陽、NEU International Hotel
+  Northeastern University, Shenyang, China: 中国・瀋陽、東北大学
+  Online: オンライン
+  Riken, Wako, Japan: 和光・理化学研究所
+  The University of Tokyo, Kashiwa, Japan: 柏・東京大学
+  Tohoku University, Sendai, Japan: 仙台・東北大学
+  Tokyo Convention Hall, Tokyo, Japan: 東京・東京コンベンションホール
+  Toyama, Japan: 富山
+  Tsukuba International Congress Center, Tsukuba, Japan: つくば国際会議場
+  Tsuna Heights, Awaji, Hyogo, Japan: 兵庫・淡路島、津名ハイツ
+summaries:
+  Jiang2024Dual: 非エルミート系をハミルトニアンと時間発展演算子のそれぞれの対称性から分類する「双対対称性分類」を提案しました。この分類に基づき、非ユニタリ量子ウォークの時間発展演算子を非エルミートハミルトニアンとみなすことで、Z₂ 点ギャップトポロジカル相を実現しました。
+  Jiang2024Stacked: カイラル対称性をもつ系では、偶数層を積層しても Z₂ トポロジカル相が安定に保たれる場合があります。一次元のクラス DIII 超伝導体をクラス AII† の非エルミート系に対応づけ、非エルミート系の準位反発からこの安定性を説明しました。
+  Li2026Planck: 量子重力の効果による交換関係の変形を、ナノグラム質量の機械共振器の振動数のずれから調べる量子モデルを提案しました。検出光の非線形性を利用して微小なずれを増幅し、測定分解能を高める方法を示しました。
+  Jiang2026Isometrization: ゲージ伝搬により、指定した直交中心をもつ等長テンソルネットワーク状態を近似的に構成する手法を提案しました。高次元では、局所テンソルを等長因子と出力脚ごとの因子を用いて近似分解し、後者を隣接テンソルへ伝搬させます。ランダムテンソルとキタエフスピン液体のループガステンソルを用いて精度を検証しました。
+figure: 鎖状格子（a）と正方格子（b）におけるゲージ伝搬。矢印は青色の直交中心に向かう伝搬方向を表します。
+person: 姜 治宇
+degree: 博士（工学）
+courses:
+  2020-spring-teaching:
+    title: 量子力学 II
+    location: 中国・大連
+    venue: 大連理工大学 物理学院

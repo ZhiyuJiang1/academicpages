@@ -3,14 +3,8 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+section: teaching
+language: en
 ---
 
-<div class="records">
-  {% for post in site.teaching reversed %}
-    <article class="record">
-      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-      <p>{{ post.type }} · {{ post.venue }}</p>
-      <div class="record-meta">{{ post.date | date: '%B %Y' }} · {{ post.location }}</div>
-    </article>
-  {% endfor %}
-</div>
+{% include section.html %}

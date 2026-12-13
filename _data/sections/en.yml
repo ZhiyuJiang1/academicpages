@@ -1,0 +1,59 @@
+contact: Contact
+experience: Research Experience
+education: Education
+honors: Awards and Scholarships
+languages: Languages
+spoken: Mandarin Chinese, English, and Japanese
+field: Theoretical condensed matter physics and computational physics
+publications: Publications
+preprints: Preprints
+manuscripts: Journal Articles
+scholar: Google Scholar profile
+talks: Talks
+teaching: Teaching
+links:
+  osaka: The University of Osaka
+  qiqb: Center for Quantum Information and Quantum Biology (QIQB)
+  ueda: Ueda Group
+  profile: Hiroshi Ueda · researchmap
+  hokkaido: Hokkaido University
+  faculty: Faculty / Graduate School of Engineering
+  division: Division of Applied Physics
+  condensed: Laboratory of Condensed Matter Physics
+  solid: Laboratory of Solid States Physics
+  resources: Research Resources
+  electrons: arXiv · Strongly Correlated Electrons
+  quantum: arXiv · Quantum Physics
+experience_entries:
+- title: Specially Appointed Researcher
+  organization: Center for Quantum Information and Quantum Biology, The University of Osaka
+  period: Jul 2025 – Present
+- title: Academic Researcher
+  organization: Faculty of Engineering, Hokkaido University
+  period: May – Jun 2025
+- title: Research Student
+  organization: Faculty of Engineering, Hokkaido University
+  period: Oct 2021 – Mar 2022
+education_entries:
+- title: Ph.D. in Engineering (Applied Physics)
+  organization: Graduate School of Engineering, Hokkaido University
+  period: Apr 2022 – Mar 2025
+- title: Master of Science in Theoretical Physics
+  organization: School of Physics, Dalian University of Technology
+  period: Sep 2018 – Jun 2021
+- title: Bachelor of Science in Applied Physics
+  organization: College of Science, Northeastern University (Shenyang)
+  period: Oct 2014 – Jun 2018
+award_entries:
+- title: Third Prize in Poster Presentation at QuIST-VIII Conference
+  organization: QuIST-VIII Organizing Committee
+  period: Aug 2024
+  id: awards-1
+- title: Hokkaido University EXEX Doctoral Fellowship
+  organization: Hokkaido University
+  period: Apr 2024 – Mar 2025
+  id: awards-2
+- title: Hokkaido University DX Doctoral Fellowship
+  organization: Hokkaido University
+  period: Apr 2022 – Mar 2024
+  id: awards-3

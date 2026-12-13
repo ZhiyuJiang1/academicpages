@@ -28,4 +28,4 @@
 
 {% include news-list.html compact=true %}
 
-[{{ t.all }} →]({{ '/news/' | relative_url }})
+[{{ t.all }} →]({{ site.data.languages[lang].path | append: 'news/' | relative_url }})

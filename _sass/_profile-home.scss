@@ -226,3 +226,31 @@ html:not(:lang(en)) .home {
 @media(max-width: 640px) {
   .greedy-nav .hidden-links { max-width: calc(100vw - 2.5rem); }
 }
+
+/* Match the reading to each part of the Japanese name. */
+.name-ja {
+  font-family: var(--cjk-serif);
+  white-space: nowrap;
+  ruby { ruby-position: over; ruby-align: center; }
+  rt {
+    font: 500 .36em/1.3 var(--cjk-sans);
+    color: var(--muted);
+    letter-spacing: .04em;
+    text-align: center;
+  }
+}
+.author__name .name-ja rt { font-size: .53em; }
+.author__name .profile-degree { font: 400 .76em/1.3 var(--cjk-serif); white-space: nowrap; }
+html:lang(ja) .home #main h1 { padding-top: .25em; }
+html:not(:lang(en)) body:not(.home) {
+  .author, .archive, .page, .greedy-nav { font-family: 'Inter',var(--cjk-sans); }
+  .author__name, #main h1, #main h2, #main h3 { font-family: 'Source Serif 4',var(--cjk-serif); }
+  .author__bio, .news-list, .page__content { line-height: 1.82; }
+  .cv-item__meta { font-family: 'IBM Plex Mono',var(--cjk-sans); }
+  .author__name { line-height: 1.55; }
+}
+@media (max-width: 420px) {
+  html:not(:lang(en)) .author { gap: .55rem; }
+  html:not(:lang(en)) .author__name { font-size: 1rem; }
+  html:not(:lang(en)) .profile-degree { display: block; margin-top: .18rem; }
+}

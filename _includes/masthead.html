@@ -1,4 +1,4 @@
-{% assign lang = page.language | default: 'en' %}
+{% assign lang = include.language | default: page.language | default: 'en' %}
 {% assign t = site.data.i18n[lang] %}
 {% assign home_url = site.data.languages[lang].path %}
 {% assign title_key = 'title_' | append: lang %}
@@ -12,17 +12,17 @@
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ home_url | relative_url }}"{% if page.home %} aria-current="page"{% endif %}>{{ t.home }}</a></li>
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link[title_key] | default: link.title }}</a></li>
+            {% assign destination = link.url %}
+            {% unless link.url contains 'http' %}
+              {% assign local_path = link.url | remove_first: '/' %}
+              {% assign destination = home_url | append: local_path %}
+            {% endunless %}
+            <li class="masthead__menu-item"><a href="{% if destination contains 'http' %}{{ destination }}{% else %}{{ destination | relative_url }}{% endif %}"{% if page.url == destination %} aria-current="page"{% endif %}>{{ link[title_key] | default: link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden" id="more-pages"></ul>
       </nav>
-      {% if page.home %}{% include languages.html %}{% endif %}
+      {% if page.home or page.section or page.collection %}{% include languages.html %}{% endif %}
       <div class="masthead-theme-toggle">
         <button class="theme-toggle" type="button" aria-label="{{ t.theme }}" aria-pressed="false" data-active-theme="light">
           <svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true">

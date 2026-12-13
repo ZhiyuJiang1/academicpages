@@ -1,0 +1,108 @@
+{% comment %}
+  Each collection entry has one canonical document. Prepare translated
+  fragments at build time, then select the requested language before
+  navigation and theme scripts bind their event handlers.
+{% endcomment %}
+{% for variant in site.data.languages %}
+  {% assign chosen = variant[0] %}
+  {% unless chosen == 'en' %}
+    {% assign ui = site.data.sections[chosen] %}
+    {% include record-fields.html record=page %}
+    <template id="record-{{ chosen }}" data-code="{{ variant[1].code }}">
+      {% include masthead.html language=chosen %}
+      {% include author-profile.html language=chosen %}
+      <div class="translated-header">
+        {% case page.collection %}
+          {% when 'talks' %}
+            <p class="page__date"><strong>{{ ui.date }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y年%-m月%-d日' }}</time></p>
+            <p>{{ record_type }} · {{ record_venue }} · {{ record_place }}</p>
+          {% when 'awards' %}
+            {% assign award = ui.award_entries | where: 'id', page.slug | first %}
+            <h1 class="page__title">{{ award.title | default: page.title }}</h1>
+            <p>{% if award %}{{ award.organization }} · {{ award.period }}{% else %}{{ page.excerpt }}{% endif %}</p>
+          {% when 'teaching' %}
+            <h1 class="page__title">{{ record_title }}</h1>
+            <p>{{ record_type }} · {{ record_venue }} · {{ page.date | date: '%Y年%-m月' }}</p>
+          {% when 'publications' %}
+            {% if ui.summaries[page.bibkey] %}
+              <h2>{{ ui.abstract }}</h2>
+              <p>{{ ui.summaries[page.bibkey] }}</p>
+            {% endif %}
+            <h2 class="abstract-title">{{ ui.original }}</h2>
+        {% endcase %}
+      </div>
+    </template>
+  {% endunless %}
+{% endfor %}
+<script>
+(function() {
+  const language = new URLSearchParams(location.search).get('lang');
+  if (language !== 'ja' && language !== 'zh') return;
+  const selected = document.getElementById('record-' + language);
+  const fragment = selected.content;
+  const labels = {
+    {% for entry in site.data.languages %}
+      {% unless entry[0] == 'en' %}
+        {% assign ui = site.data.sections[entry[0]] %}
+        "{{ entry[0] }}": {
+          previous: {{ ui.previous | jsonify }}, next: {{ ui.next | jsonify }},
+          share: {{ ui.share | jsonify }}, info: {{ ui.more_info | jsonify }},
+          figure: {{ ui.figure | jsonify }}, id: {{ ui.talk_id | jsonify }}, oral: {{ ui.types.Talk | jsonify }},
+          category: {{ ui[page.category] | default: page.category | jsonify }}
+        },
+      {% endunless %}
+    {% endfor %}
+  }[language];
+  document.documentElement.lang = selected.dataset.code;
+  for (const selector of ['.masthead', '.sidebar .author']) {
+    const target = document.querySelector(selector);
+    if (target) target.replaceWith(fragment.querySelector(selector === '.masthead' ? selector : '.author'));
+  }
+  const header = document.querySelector('.page__inner-wrap header');
+  const translated = fragment.querySelector('.translated-header');
+  const article = document.querySelector('.page__inner-wrap');
+  if (!header) return;
+  if (translated.querySelector('h1')) {
+    header.replaceChildren(...translated.childNodes);
+    document.title = header.querySelector('h1').textContent + ' · Zhiyu Jiang';
+  } else if (header.querySelector('.abstract-title')) {
+    header.querySelector('.abstract-title').replaceWith(...translated.childNodes);
+    const abstract = article.querySelector('.page__content');
+    abstract.lang = 'en';
+    const caption = abstract.querySelector('figcaption');
+    if (caption) {
+      caption.lang = selected.dataset.code;
+      caption.firstChild.textContent = labels.figure + ' ';
+      abstract.querySelector('img').alt = labels.figure;
+    }
+    const category = article.querySelector('.page__taxonomy');
+    if (category && labels.category) {
+      const link = document.createElement('a');
+      link.href = '{{ "/" | relative_url }}' + language + '/publications/';
+      link.textContent = labels.category;
+      category.replaceChildren(link);
+    }
+  } else if (translated.querySelector('.page__date')) {
+    header.replaceChildren(header.querySelector('h1'), ...translated.childNodes);
+  }
+  for (const link of article.querySelectorAll('.page__content a')) {
+    if (link.textContent.trim() === 'More information here') link.textContent = labels.info;
+  }
+  for (const p of article.querySelectorAll('.page__content p')) {
+    const id = p.textContent.trim().match(/^Presentation ID: (\S+) \(oral presentation\)\.$/);
+    if (id) p.textContent = labels.id + '：' + id[1] + '（' + labels.oral + '）';
+  }
+  const share = article.querySelector('.page__share-title');
+  if (share) share.textContent = labels.share;
+  article.querySelectorAll('.page__share a').forEach(link => {
+    const url = new URL(link.href);
+    url.searchParams.set(url.searchParams.has('url') ? 'url' : 'text', location.href);
+    link.href = url.href;
+    link.title = labels.share + ' · ' + link.textContent.trim();
+  });
+  article.querySelectorAll('.pagination--pager').forEach((link, i) => {
+    link.textContent = i ? labels.next : labels.previous;
+    if (!link.classList.contains('disabled')) link.search = '?lang=' + language;
+  });
+})();
+</script>
