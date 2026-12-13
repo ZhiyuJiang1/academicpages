@@ -1,4 +1,4 @@
 <article class="record" itemscope itemtype="https://schema.org/ScholarlyArticle">
-  <h3 itemprop="headline"><a href="{{ post.url | relative_url }}">{{ post.title | replace: 'Z2', 'Z₂' }}</a></h3>
+  <h3 itemprop="headline"><a href="{{ post.url | relative_url }}{{ suffix }}">{{ post.title | replace: 'Z2', 'Z₂' }}</a></h3>
   {% include publication-meta.html paper=post %}
 </article>

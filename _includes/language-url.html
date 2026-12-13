@@ -1,0 +1,5 @@
+{%- if page.collection -%}
+  {{- page.url | relative_url -}}{% unless include.key == 'en' %}?lang={{ include.key }}{% endunless %}
+{%- else -%}
+  {{- site.data.languages[include.key].path | relative_url -}}{% if page.section %}{{ page.section }}/{% endif %}
+{%- endif -%}

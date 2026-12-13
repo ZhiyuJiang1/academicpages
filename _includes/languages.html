@@ -1,9 +1,10 @@
 <nav class="languages" aria-label="{{ t.switch }}">
   <div class="lang-wide">
     {% for entry in site.data.languages %}
+      {% assign target_lang = entry[0] %}
       {% assign option = entry[1] %}
       <a lang="{{ option.code }}" hreflang="{{ option.code }}" aria-label="{{ option.full }}"
-         href="{{ option.path | relative_url }}"{% if lang == entry[0] %} aria-current="page"{% endif %}>{{ option.label }}</a>
+         href="{% include language-url.html key=target_lang %}"{% if lang == entry[0] %} aria-current="page"{% endif %}>{{ option.label }}</a>
     {% endfor %}
   </div>
   <details class="lang-narrow">
@@ -15,9 +16,10 @@
     </summary>
     <div>
       {% for entry in site.data.languages %}
+        {% assign target_lang = entry[0] %}
         {% assign option = entry[1] %}
         <a lang="{{ option.code }}" hreflang="{{ option.code }}"
-           href="{{ option.path | relative_url }}"{% if lang == entry[0] %} aria-current="page"{% endif %}>{{ option.full }}</a>
+           href="{% include language-url.html key=target_lang %}"{% if lang == entry[0] %} aria-current="page"{% endif %}>{{ option.full }}</a>
       {% endfor %}
     </div>
   </details>

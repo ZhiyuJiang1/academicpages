@@ -142,10 +142,12 @@
 {% endif %}
 <!-- end SEO -->
 
-{% if page.home %}
+{% if page.home or page.section %}
 {% for entry in site.data.languages %}
-  {% assign language = entry[1] %}
-  <link rel="alternate" hreflang="{{ language.code }}" href="{{ language.path | absolute_url }}">
+  {% assign target_lang = entry[0] %}
+  {% capture alternate %}{% include language-url.html key=target_lang %}{% endcapture %}
+  <link rel="alternate" hreflang="{{ entry[1].code }}" href="{{ site.url }}{{ alternate | strip }}">
 {% endfor %}
-<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+{% capture english %}{% include language-url.html key="en" %}{% endcapture %}
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ english | strip }}">
 {% endif %}

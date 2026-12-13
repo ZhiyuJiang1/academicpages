@@ -1,0 +1,9 @@
+{% assign talks_by_year = site.talks | sort: 'date' | reverse | group_by_exp: 'post', "post.date | date: '%Y'" %}
+{% for year in talks_by_year %}
+  <h2>{{ year.name }}</h2>
+  <div class="records">
+    {% for post in year.items %}
+      {% include archive-single-talk.html %}
+    {% endfor %}
+  </div>
+{% endfor %}

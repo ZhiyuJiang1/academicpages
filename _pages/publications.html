@@ -3,20 +3,8 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+section: publications
+language: en
 ---
 
-{% for category in site.publication_category %}
-  {% assign papers = site.publications | where: 'category', category[0] | sort: 'date' | reverse %}
-  {% if papers.size > 0 %}
-    <h2>{{ category[1].title }}</h2>
-    <div class="records">
-      {% for post in papers %}
-        {% include archive-single-publication.html %}
-      {% endfor %}
-    </div>
-  {% endif %}
-{% endfor %}
-
-{% if site.author.googlescholar %}
-  <p><a href="{{ site.author.googlescholar }}">Google Scholar profile →</a></p>
-{% endif %}
+{% include section.html %}

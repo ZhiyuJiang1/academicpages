@@ -4,7 +4,7 @@
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}
 
-{% if page.home %}
+{% if page.home or page.section or page.collection %}
 <script>
 (function() {
   const menu = document.querySelector('.lang-narrow');

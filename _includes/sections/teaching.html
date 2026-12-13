@@ -1,0 +1,10 @@
+<div class="records">
+  {% for post in site.teaching reversed %}
+    {% include record-fields.html record=post %}
+    <article class="record">
+      <h2><a href="{{ post.url | relative_url }}{{ suffix }}">{{ record_title }}</a></h2>
+      <p>{{ record_type }} · {{ record_venue }}</p>
+      <div class="record-meta">{{ post.date | date: month_format }} · {{ record_place }}</div>
+    </article>
+  {% endfor %}
+</div>

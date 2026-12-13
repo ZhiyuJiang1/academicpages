@@ -25,6 +25,7 @@ layout: compress
       </footer>
     </div>
 
+    {% if page.collection %}{% include record-languages.html %}{% endif %}
     {% include scripts.html %}
 
   </body>

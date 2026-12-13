@@ -1,4 +1,5 @@
+{% include record-fields.html record=post %}
 <li>
-  <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-  {% if post.venue %}<span class="cv-meta">{{ post.type }}{% if post.type %} · {% endif %}{{ post.venue }} · {{ post.date | date: '%Y' }}</span>{% endif %}
+  <a href="{{ post.url | relative_url }}{{ suffix }}">{{ record_title }}</a>
+  {% if record_venue %}<span class="cv-meta">{{ record_type }}{% if record_type %} · {% endif %}{{ record_venue }} · {{ post.date | date: '%Y' }}</span>{% endif %}
 </li>

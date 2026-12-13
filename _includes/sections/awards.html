@@ -1,0 +1,10 @@
+<div class="records">
+  {% for post in site.awards %}
+    {% assign award = nil %}
+    {% unless lang == 'en' %}{% assign award = ui.award_entries | where: 'id', post.slug | first %}{% endunless %}
+    <article class="record">
+      <h2><a href="{{ post.url | relative_url }}{{ suffix }}">{{ award.title | default: post.title }}</a></h2>
+      <p>{% if award %}{{ award.organization }} · {{ award.period }}{% else %}{{ post.excerpt | replace: " - ", " – " }}{% endif %}</p>
+    </article>
+  {% endfor %}
+</div>
