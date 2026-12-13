@@ -1,14 +1,20 @@
 items:
   - date: "2026.09.14"
     summary: "Talk at the 81st Annual Meeting of the Physical Society of Japan, Tokyo."
+    summary_ja: "日本物理学会第81回年次大会（東京）で口頭発表を行いました。"
+    summary_zh: "在东京举行的日本物理学会第 81 届年会上作口头报告。"
     url: /talks/2026-09-14-talk-17
     text: "Gave a talk titled “ゲージ伝搬によるテンソルネットワーク状態のアイソメトリ化” at the 81st Annual Meeting of the Physical Society of Japan in Tokyo, Japan."
   - date: "2026.08.29"
     summary: "Talk at the 22nd Quantum Spin Systems Workshop, Awaji."
+    summary_ja: "第22回量子スピン系研究会（淡路島）で講演しました。"
+    summary_zh: "在淡路岛举行的第 22 届量子自旋系统研讨会上作报告。"
     url: /talks/2026-08-29-talk-16
     text: "Gave a talk titled “Isometrization of Tensor Network States via Gauge Propagation” at 第22回量子スピン系研究会 in Awaji island, Japan."
   - date: "2026.08.25"
     summary: "Talk at the SQAI-NCTS Joint Workshop, Yokohama."
+    summary_ja: "SQAI-NCTS Joint Workshop 2026（横浜）で講演しました。"
+    summary_zh: "在横滨举行的 SQAI-NCTS Joint Workshop 2026 上作报告。"
     url: /talks/2026-08-25-talk-15
     text: "Gave a talk titled “Isometrization of Tensor Network States via Gauge Propagation” at SQAI-NCTS Joint Workshop 2026 in Yokohama, Japan."
   - date: "2026.07.12"
