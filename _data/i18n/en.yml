@@ -1,0 +1,34 @@
+home: Home
+role: Specially Appointed Researcher
+school: The University of Osaka
+unit: QIQB
+more: More pages
+switch: Language
+theme: Toggle color theme
+office: Office
+research: Research Interests
+latest: Latest News
+all: View all news
+
+bio: |-
+  In [Hiroshi Ueda’s group](https://www.ueda-group.qiqb.osaka-u.ac.jp/), I use tensor network methods to study quantum many-body systems. This research is part of the JST CREST project “[Quantum-classical fusion mediated by tensor network](https://www.jst.go.jp/kisoken/crest/en/project/1111119/1111119_2024.html)”.
+
+  I received my PhD in Engineering from Hokkaido University in 2025. My [doctoral research](https://doi.org/10.14943/doctoral.k16337), supervised by [Hideaki Obuse](https://researchmap.jp/hideaki.obuse), focused on non-Hermitian topology and quantum walks.
+
+topics:
+  tensor_networks:
+    title: Tensor Networks
+    description: Tensor networks describe quantum many-body states by encoding entanglement in the links between tensors.
+    alt: A square lattice of connected tensors, each with one open physical index.
+  non_hermitian:
+    title: Non-Hermitian Systems
+    description: In non-Hermitian systems, complex energies can describe how waves oscillate, grow, or decay.
+    alt: Complex energy levels of a two-dimensional lattice. Open boundaries give a horizontal line on the real axis. Periodic boundaries give a broad elliptical ring.
+  topology:
+    title: Topological Physics
+    description: Topological phases of matter are defined by global features of quantum states that are stable against small local changes.
+    alt: A blue ring and an orange ring linked once to form a Hopf link.
+  quantum_walks:
+    title: Quantum Walks
+    description: In a quantum walk, interference between different paths shapes how a particle spreads through space.
+    alt: Position probabilities after 56 steps. Blue bars show the two peaks of a quantum walk. The orange surface shows a classical random walk peaking at the starting point.

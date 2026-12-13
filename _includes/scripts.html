@@ -3,3 +3,23 @@
 
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}
+
+{% if page.home %}
+<script>
+(function() {
+  const menu = document.querySelector('.lang-narrow');
+  document.addEventListener('click', function(event) {
+    if (!menu.contains(event.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
+  window.addEventListener('resize', function() {
+    if (!menu.offsetWidth) menu.open = false;
+  });
+})();
+</script>
+{% endif %}

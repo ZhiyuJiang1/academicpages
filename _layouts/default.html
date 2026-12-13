@@ -5,13 +5,13 @@ layout: compress
 {% include base_path %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ site.data.languages[page.language].code | default: 'en' }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
-  <body{% if page.url == "/" %} class="home"{% endif %}>
+  <body{% if page.home %} class="home"{% endif %}>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}

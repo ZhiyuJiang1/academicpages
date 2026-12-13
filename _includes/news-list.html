@@ -1,3 +1,4 @@
+{% assign summary_key = 'summary_' | append: page.language %}
 {% assign entries = site.data.news.items %}
 {% if include.compact %}{% assign entries = entries | slice: 0, 3 %}{% endif %}
 <ul class="news-list">
@@ -6,7 +7,7 @@
       <time datetime="{{ item.date | replace: '.', '-' }}">{{ item.date }}</time>
       <span>
         {% if item.url %}<a href="{{ item.url | relative_url }}">{% endif %}
-        {% if include.compact and item.summary %}{{ item.summary }}{% else %}{{ item.text }}{% endif %}
+        {% if include.compact and item.summary %}{{ item[summary_key] | default: item.summary }}{% else %}{{ item.text }}{% endif %}
         {% if item.url %}</a>{% endif %}
       </span>
     </li>

@@ -1,3 +1,6 @@
+{% assign lang = page.language | default: 'en' %}
+{% assign t = site.data.i18n[lang] %}
+{% assign home_url = site.data.languages[lang].path %}
 {% include base_path %}
 
 {% if page.author and site.data.authors[page.author] %}
@@ -6,7 +9,7 @@
 
 <div class="author" itemscope itemtype="http://schema.org/Person">
 
-  <a class="author__avatar" href="{{ '/' | relative_url }}">
+  <a class="author__avatar" href="{{ home_url | relative_url }}">
     {% if author.avatar contains "://" %}
       <img src="{{ author.avatar }}" alt="{{ author.name }}">
     {% else %}
@@ -21,7 +24,7 @@
   </div>
 
   <div class="author__urls-wrapper">
-    {% unless page.url == "/" %}<button type="button" aria-expanded="false" aria-controls="contact-links">Contact</button>{% endunless %}
+    {% unless page.home %}<button type="button" aria-expanded="false" aria-controls="contact-links">Contact</button>{% endunless %}
     <ul class="author__urls social-icons" id="contact-links">
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
@@ -43,11 +46,16 @@
       {% endif %}
       <li class="office">
         <address>
-          <strong>Office</strong><br>
-          Room A707<br>
+          <strong>{{ t.office }}</strong><br>
+          {% if lang == 'ja' %}
+          〒560-0043<br>大阪府豊中市待兼山町1-2<br>
+          <a href="https://maps.app.goo.gl/JQEYTt8vdqNQM1bi8" aria-label="豊中共創棟AをGoogleマップで表示">豊中共創棟A</a> 707号室
+          {% else %}
+          Room 707<br>
           <a href="https://maps.app.goo.gl/JQEYTt8vdqNQM1bi8" aria-label="Toyonaka Co-Creation Building A on Google Maps">Toyonaka Co-Creation Building A</a><br>
           1-2 Machikaneyama-cho<br>
           Toyonaka, Osaka 560-0043<br>Japan
+          {% endif %}
         </address>
       </li>
     </ul>

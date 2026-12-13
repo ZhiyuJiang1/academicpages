@@ -1,21 +1,35 @@
 main:
   - title: "CV"
+    title_ja: "略歴"
+    title_zh: "简历"
     url: /cv/
 
   - title: "News"
+    title_ja: "お知らせ"
+    title_zh: "动态"
     url: /news/
 
   - title: "Publications"
+    title_ja: "論文"
+    title_zh: "论文"
     url: /publications/
 
   - title: "Talks"
+    title_ja: "学会発表"
+    title_zh: "学术报告"
     url: /talks/
 
   - title: "Awards"
+    title_ja: "受賞"
+    title_zh: "获奖"
     url: /awards/
 
   - title: "Teaching"
+    title_ja: "教育"
+    title_zh: "教学"
     url: /teaching/
 
   - title: "Links"
+    title_ja: "リンク"
+    title_zh: "链接"
     url: /links/
