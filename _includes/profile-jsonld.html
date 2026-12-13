@@ -1,0 +1,45 @@
+{% assign profile_url = '/' | absolute_url %}
+{% assign institution = site.data.sections[page.language].links %}
+{% assign bio = site.data.i18n[page.language] %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ canonical_url | jsonify }},
+  "inLanguage": {{ site.data.languages[page.language].code | jsonify }},
+  "name": {{ seo.title | jsonify }},
+  "description": {{ seo.home | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ profile_url | append: '#person' | jsonify }},
+    "url": {{ profile_url | jsonify }},
+    "name": {{ page.title | jsonify }},
+    "alternateName": [{% if page.language == 'en' %}"姜治宇"{% else %}{{ site.name | jsonify }}{% endif %}, "ジアン チウ"],
+    "image": {{ site.author.avatar | prepend: '/images/' | absolute_url | uri_escape | jsonify }},
+    "jobTitle": {{ bio.role | jsonify }},
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ institution.osaka | jsonify }},
+      "url": "https://www.osaka-u.ac.jp/"
+    },
+    "affiliation": {
+      "@type": "Organization",
+      "name": {{ institution.qiqb | jsonify }},
+      "url": "https://qiqb.osaka-u.ac.jp/"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ institution.hokkaido | jsonify }}
+    },
+    "knowsAbout": [
+      {% for topic in bio.topics %}{{ topic[1].title | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}
+    ],
+    "sameAs": [
+      {{ site.author.googlescholar | jsonify }},
+      {{ site.author.researchmap | jsonify }},
+      {{ site.author.researchgate | jsonify }},
+      "https://www.ueda-group.qiqb.osaka-u.ac.jp/authors/zhiyu-jiang/"
+    ]
+  }
+}
+</script>
