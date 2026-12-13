@@ -1,5 +1,0 @@
-{% assign course = ui.courses[include.record.slug] %}
-{% assign record_title = course.title | default: include.record.title %}
-{% assign record_type = ui.types[include.record.type] | default: include.record.type %}
-{% assign record_venue = course.venue | default: include.record.venue %}
-{% assign record_place = course.location | default: ui.places[include.record.location] | default: include.record.location %}

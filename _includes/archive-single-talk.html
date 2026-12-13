@@ -1,6 +1,0 @@
-{% include record-fields.html record=post %}
-<article class="record">
-  <h3><a href="{{ post.url | relative_url }}{{ suffix }}">{{ record_title }}</a></h3>
-  <p>{{ record_venue }} · {{ record_place }}</p>
-  <div class="record-meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: date_format }}</time> · {{ record_type }}</div>
-</article>

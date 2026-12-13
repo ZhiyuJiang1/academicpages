@@ -1,5 +1,0 @@
-{% include record-fields.html record=post %}
-<li>
-  <a href="{{ post.url | relative_url }}{{ suffix }}">{{ record_title }}</a>
-  <span class="cv-meta">{{ record_type }} · {{ record_venue }} · {{ record_place }} · {{ post.date | date: date_format }}</span>
-</li>
